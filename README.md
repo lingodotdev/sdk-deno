@@ -4,7 +4,7 @@
 > This SDK is deprecated and no longer maintained. It calls the V1 API, which stops on 29 January 2027.
 > Call the V2 jobs API instead, from any language over HTTP: https://lingo.dev/en/docs/api/jobs
 > In Deno, use the new JavaScript SDK instead: `import { createClient } from "npm:@lingo.dev/sdk";`. See its docs at https://lingo.dev/en/docs/sdk.
-> To move existing code, see https://lingo.dev/docs/devtools/api/migration
+> To move existing code, see https://lingo.dev/en/docs/legacy/migrate-from-v1
 
 A powerful, dependency-free Deno SDK for the Lingo.dev localization platform. Optimized for Edge Runtime environments and Supabase Functions.
 
